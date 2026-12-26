@@ -12,9 +12,10 @@
 ## Read in this order
 
 1. [`START_HERE.md`](START_HERE.md) — 2-minute summary for AI assistants
-2. [`BUILD_WINDOWS.md`](BUILD_WINDOWS.md) — how to build/test on Windows
-3. [`PENDING_LIST.md`](PENDING_LIST.md) — what is done, what is pending
-4. [`SALVAGE_FINDINGS.md`](SALVAGE_FINDINGS.md) — Delta/Dhan API research notes
+2. [`GOALS_AND_DECISIONS.md`](GOALS_AND_DECISIONS.md) — our end goal + locked decisions
+3. [`BUILD_WINDOWS.md`](BUILD_WINDOWS.md) — how to build/test on Windows
+4. [`PENDING_LIST.md`](PENDING_LIST.md) — what is done, what is pending
+5. [`SALVAGE_FINDINGS.md`](SALVAGE_FINDINGS.md) — Delta/Dhan API research notes
 
 ## What was built (inside `degenview/`)
 
