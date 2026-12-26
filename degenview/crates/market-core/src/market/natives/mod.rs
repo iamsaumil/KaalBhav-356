@@ -1196,6 +1196,7 @@ impl DataSource {
             | Self::MetaTrader
             | Self::Deriv
             | Self::Delta
+            | Self::Dhan
             | Self::DexScreener => self.plan(timeframe).is_some(),
             Self::CoinGecko => samples::chart_days(timeframe, 1).is_some(),
             // Its readings are five minutes apart, or coarser where a longer candle is built.
