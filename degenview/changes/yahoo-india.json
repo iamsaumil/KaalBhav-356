@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "new",
+    "rank": 5,
+    "text": {
+      "en": "Indian shares and indices (symbols ending .NS or .BO, and ^NSEI, ^NSEBANK, ^BSESN, ^INDIAVIX) now chart on their own exchange clock: their intraday candles are cut from the 09:15 open in India time, so an hour candle, say, holds 09:15 to 10:15 like everywhere else.",
+      "de": "Indische Aktien und Indizes (Symbole mit der Endung .NS oder .BO sowie ^NSEI, ^NSEBANK, ^BSESN und ^INDIAVIX) werden jetzt nach ihrer eigenen Börsenuhr dargestellt: Ihre Intraday-Kerzen werden ab der Eröffnung um 09:15 indische Zeit geschnitten, sodass eine Stundenkerze etwa von 09:15 bis 10:15 reicht.",
+      "es": "Las acciones e índices de la India (símbolos terminados en .NS o .BO, y ^NSEI, ^NSEBANK, ^BSESN, ^INDIAVIX) ahora se grafican con su propio reloj bursátil: sus velas intradía se cortan desde la apertura de las 09:15, hora de la India, así que una vela horaria abarca, por ejemplo, de 09:15 a 10:15.",
+      "hi": "भारतीय शेयर और सूचकांक (प्रतीक .NS या .BO में समाप्त, तथा ^NSEI, ^NSEBANK, ^BSESN, ^INDIAVIX) अब अपनी ही बाज़ार घड़ी पर चार्ट होते हैं: उनकी इंट्राडे कैंडल भारत समय सुबह 09:15 के खुलने से कटती हैं, इसलिए एक घंटे की कैंडल उदाहरण के लिए 09:15 से 10:15 तक होती है।",
+      "pl": "Indyjskie akcje i indeksy (symbole kończące się na .NS lub .BO oraz ^NSEI, ^NSEBANK, ^BSESN, ^INDIAVIX) są teraz rysowane według własnego zegara giełdowego: ich świece intraday są cięte od otwarcia o 09:15 czasu indyjskiego, więc świeca godzinna obejmuje na przykład godziny 09:15-10:15.",
+      "ru": "Индийские акции и индексы (символы с суффиксами .NS или .BO, а также ^NSEI, ^NSEBANK, ^BSESN и ^INDIAVIX) теперь рисуются по собственным биржевым часам: их внутридневные свечи режутся от открытия в 09:15 по индийскому времени, поэтому часовая свеча охватывает, например, 09:15-10:15.",
+      "zh": "印度股票和指数（以 .NS 或 .BO 结尾的符号，以及 ^NSEI、^NSEBANK、^BSESN、^INDIAVIX）现在按其自身交易所时钟绘图：其日内蜡烛图从印度时间 09:15 开盘开始划分，因此一根小时蜡烛涵盖 09:15 至 10:15。",
+      "zh-Hant": "印度股票和指數（以 .NS 或 .BO 結尾的符號，以及 ^NSEI、^NSEBANK、^BSESN、^INDIAVIX）現在按其自身交易所時鐘繪圖：其日內蠟燭圖從印度時間 09:15 開盤開始劃分，因此一根小時蠟燭涵蓋 09:15 至 10:15。"
+    }
+  }
+]
