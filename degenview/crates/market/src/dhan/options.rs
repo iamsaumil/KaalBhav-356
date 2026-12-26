@@ -8,7 +8,6 @@
 use super::wire::{date_to_days, days_date, parse_expiries, post};
 use super::{BASE_URL, Dhan};
 use crate::error::ProviderError;
-use crate::ports::clock::Clock;
 use crate::ports::http::Pace;
 use crate::venue::options::{OptionChain, OptionChains, OptionQuote};
 use crate::venue::ticker::json;

@@ -11,7 +11,6 @@ use crate::candles::normalize;
 use crate::error::{ErrorKind, ProviderError};
 use crate::kline_endpoint::{self, KlineEndpoint};
 use crate::paging::{HistoryStart, Paging};
-use crate::ports::clock::Clock;
 use crate::venue::candles::{CandleRequest, CandleSource};
 use degenview_market_core::market::delta::history_symbol;
 use degenview_market_core::{DataSource, Kline, Timeframe};

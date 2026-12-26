@@ -7,7 +7,6 @@
 use super::wire::{get, parse_tickers};
 use super::{BASE_URL, Delta};
 use crate::error::ProviderError;
-use crate::ports::http::Http;
 use crate::venue::quotes::{Fetched, Outcome, QuoteRequest, QuoteSource};
 use degenview_market_core::DataSource;
 use degenview_market_core::exchange::Market;

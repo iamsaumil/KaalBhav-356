@@ -5,8 +5,7 @@
 
 use super::wire::{parse_quotes, post};
 use super::{BASE_URL, Dhan};
-use crate::error::ProviderError;
-use crate::ports::http::Http;
+use crate::error::{ErrorKind, ProviderError};
 use crate::venue::quotes::{Fetched, Outcome, QuoteRequest, QuoteSource};
 use degenview_market_core::DataSource;
 use degenview_market_core::exchange::Market;

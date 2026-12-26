@@ -6,7 +6,6 @@
 use super::wire::{Product, Ticker, get, parse_tickers};
 use super::{BASE_URL, Delta};
 use crate::error::{ErrorKind, ProviderError};
-use crate::ports::http::Http;
 use crate::venue::options::{OptionChain, OptionChains, OptionQuote};
 use degenview_market_core::DataSource;
 use degenview_market_core::market::delta::{UNDERLYING, expiry_param};
@@ -130,7 +129,7 @@ fn parse_chain(
             .or_else(|| by_symbol.get(product.symbol.as_str()));
         // An id is authoritative: a ticker whose id names another product never prices this one.
         let ticker = match (ticker, ticker.and_then(|t| t.product_id.as_deref())) {
-            (Some(t), Some(id)) if id != product.id => None,
+            (Some(_), Some(id)) if id != product.id => None,
             (t, _) => t.copied(),
         };
         let quote = quote(product, ticker, spot);

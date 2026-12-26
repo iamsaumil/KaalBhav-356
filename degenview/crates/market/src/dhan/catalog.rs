@@ -11,7 +11,7 @@ use crate::catalog::search::HITS;
 use crate::error::ProviderError;
 use crate::ports::http::Request;
 use crate::venue::search::{
-    Cut, Found, NAME_SEPARATOR, NamedAssets, SearchResult, StockListing, SymbolSearch,
+    Cut, Found, NAME_SEPARATOR, NamedAssets, SearchResult, SymbolSearch,
 };
 use degenview_market_core::DataSource;
 use degenview_market_core::market::dhan::api_segment;
@@ -210,9 +210,9 @@ pub(super) fn parse_scrip_master(body: &str) -> Result<Vec<Instrument>, Provider
         .ok_or_else(|| ProviderError::malformed(DataSource::Dhan, "expected a scrip master"))?;
     let columns = Columns::read(&header)
         .ok_or_else(|| ProviderError::malformed(DataSource::Dhan, "expected scrip master columns"))?;
-    let field = |row: &[String], index: usize| -> &str {
+    fn field<'a>(row: &'a [String], index: usize) -> &'a str {
         row.get(index).map(|value| value.trim()).unwrap_or("")
-    };
+    }
     let mut seen = HashSet::new();
     let mut instruments = Vec::new();
     for line in lines {
@@ -272,10 +272,3 @@ fn csv_row(line: &str) -> Vec<String> {
     fields
 }
 
-/// The headers a scrip-master download is asked with: the login headers ride along harmlessly
-/// and spare a second shape of request. (Kept beside the download so a future signed variant
-/// has one place to change.)
-#[allow(dead_code)]
-fn _headers_unused() {
-    let _ = headers;
-}
