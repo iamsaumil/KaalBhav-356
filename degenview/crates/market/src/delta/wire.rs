@@ -99,7 +99,7 @@ fn id_text(value: Option<&Value>) -> Option<String> {
 
 /// One live BTC option product of the master, as the chain and the search read it.
 #[derive(Clone, Debug, PartialEq)]
-pub(super) struct Product {
+pub(crate) struct Product {
     pub id: String,
     pub symbol: String,
     pub is_call: bool,

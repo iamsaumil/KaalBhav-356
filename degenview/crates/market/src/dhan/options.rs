@@ -176,15 +176,6 @@ fn parse_chain(
     })
 }
 
-/// The key Dhan wrote one strike under (`25650.000000`): integral strikes as written, others in
-/// the shortest round-trip spelling.
-fn strike_key(strike: f64) -> String {
-    if strike == strike.trunc() && strike.abs() < 1.0e15 {
-        format!("{strike:.6}")
-    } else {
-        strike.to_string()
-    }
-}
 
 /// A contract's chartable name: its trading symbol from the scrip master, else its own id.
 fn symbol_of(venue: &Dhan, segment: &str, row: &Value) -> String {
