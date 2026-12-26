@@ -95,7 +95,7 @@ mod tests {
         assert!(call.is_call);
         assert_eq!(call.strike, 85_000.0);
         assert_eq!(civil_from_days(call.expiry_day), (2026, 12, 25));
-        let put = parse_contract("p-btc-85000.5-260102").expect("a put");
+        let put = parse_contract("p-btc-85000.5-020126").expect("a put");
         assert!(!put.is_call);
         assert_eq!(put.strike, 85_000.5);
         assert_eq!(civil_from_days(put.expiry_day), (2026, 1, 2));
