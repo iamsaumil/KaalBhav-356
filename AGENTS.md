@@ -1,3 +1,16 @@
+<!-- ============================================================
+     AI / DEVELOPER NOTICE — READ FIRST
+     ============================================================ -->
+> **⚠️ THIS FORK'S MAIN PROJECT IS IN THE `degenview/` FOLDER.**
+> The rest of this repo root is the untouched upstream NautilusTrader base code.
+> - App code: `degenview/` (Rust charting app, DegenView fork)
+> - Read first: `START_HERE.md`, then `BUILD_WINDOWS.md`, then `PENDING_LIST.md`
+> - Build/test: always `cd degenview` first — NEVER run `cargo` in the repo root
+>   (root `Cargo.toml` builds upstream Nautilus, not this project).
+> - Our work: P0 Labels/Lines, India IST grid fix, Dhan provider, Delta India BTC options.
+
+<!-- ============================================================ -->
+
 # Agent Instructions
 
 Read [AI_POLICY.md](AI_POLICY.md) and [CONTRIBUTING.md](CONTRIBUTING.md) before making changes.
