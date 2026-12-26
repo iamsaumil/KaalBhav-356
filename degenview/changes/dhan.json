@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "new",
+    "rank": 5,
+    "text": {
+      "en": "New in Settings ▸ Market Data ▸ Dhan: paste your Dhan client ID and access token to chart Indian stocks, indices and F&O live from your own Data API login — candles at 1, 5, 15, 25 and 60 minute lengths, daily history, watchlist prices and option chains with premium, bid/ask, volume and open interest. Search reads Dhan's public scrip master, so markets are found before a login is saved.",
+      "de": "Neu unter Einstellungen ▸ Marktdaten ▸ Dhan: Fügen Sie Ihre Dhan-Client-ID und Ihr Zugangstoken ein, um indische Aktien, Indizes und F&O live über Ihr eigenes Data-API-Login zu charten — Kerzen in 1, 5, 15, 25 und 60 Minuten, Tageshistorie, Watchlist-Preise und Optionsketten mit Prämie, Geld/Brief, Volumen und Open Interest. Die Suche liest Dhans öffentlichen Scrip Master, sodass Märkte schon vor dem Speichern eines Logins gefunden werden.",
+      "es": "Nuevo en Ajustes ▸ Datos del mercado ▸ Dhan: pega tu ID de cliente y token de acceso de Dhan para ver acciones, índices y F&O de la India en directo desde tu propio acceso a la Data API: velas de 1, 5, 15, 25 y 60 minutos, histórico diario, precios de la lista de seguimiento y cadenas de opciones con prima, bid/ask, volumen y open interest. La búsqueda lee el scrip master público de Dhan, así que los mercados se encuentran antes de guardar el acceso.",
+      "hi": "सेटिंग्स ▸ बाज़ार डेटा ▸ Dhan में नया: भारतीय स्टॉक, सूचकांक और F&O अपने ही Data API लॉगिन से लाइव देखने के लिए अपना Dhan क्लाइंट ID और एक्सेस टोकन पेस्ट करें — 1, 5, 15, 25 और 60 मिनट की कैंडल, दैनिक इतिहास, वॉचलिस्ट कीमतें और प्रीमियम, bid/ask, वॉल्यूम व open interest के साथ ऑप्शन चेन। खोज Dhan की सार्वजनिक scrip master पढ़ती है, इसलिए लॉगिन सहेजने से पहले ही मार्केट मिल जाते हैं।",
+      "pl": "Novinka w Ustawienia ▸ Dane rynkowe ▸ Dhan: wklej swój identyfikator klienta Dhan i token dostępu, aby śledzić indyjskie akcje, indeksy i F&O na żywo z własnego logowania do Data API — świece 1, 5, 15, 25 i 60 minut, historia dzienna, ceny listy obserwowanych oraz łańcuchy opcji z premią, bid/ask, wolumenem i open interest. Wyszukiwanie czyta publiczny scrip master Dhan, więc rynki znajdują się jeszcze przed zapisaniem logowania.",
+      "ru": "Новое в Настройки ▸ Рыночные данные ▸ Dhan: вставьте свои клиентский ID и токен доступа Dhan, чтобы видеть индийские акции, индексы и F&O в реальном времени из собственного логина Data API — свечи 1, 5, 15, 25 и 60 минут, дневная история, цены списка наблюдения и цепочки опционов с премией, bid/ask, объёмом и открытым интересом. Поиск читает публичный scrip master Dhan, поэтому рынки находятся ещё до сохранения логина.",
+      "zh": "设置 ▸ 市场数据 ▸ Dhan 新增：粘贴您的 Dhan 客户端 ID 和访问令牌，即可使用您自己的 Data API 登录实时查看印度股票、指数和 F&O——1、5、15、25 和 60 分钟蜡烛、日线历史、自选列表价格，以及带权利金、买卖价、成交量和未平仓量的期权链。搜索读取 Dhan 的公开 scrip master，因此在保存登录之前即可找到市场。",
+      "zh-Hant": "設定 ▸ 市場資料 ▸ Dhan 新增：貼上您的 Dhan 用戶端 ID 和存取權杖，即可使用您自己的 Data API 登入即時查看印度股票、指數與 F&O——1、5、15、25 和 60 分鐘蠟燭、日線歷史、自選列表價格，以及帶權利金、買賣價、成交量和未平倉量的選擇權鏈。搜尋讀取 Dhan 的公開 scrip master，因此在儲存登入之前即可找到市場。"
+    }
+  }
+]

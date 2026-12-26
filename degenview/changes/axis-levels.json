@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "new",
+    "rank": 6,
+    "text": {
+      "en": "Charts can tag the highest high and lowest low in view, the previous day's close and the market's name on the price axis, with lines to match. Right-click the price axis, under Labels and Lines.",
+      "de": "Diagramme können das höchste Hoch und das tiefste Tief in der Ansicht, den Vortagesschluss und den Marktnamen auf der Preisskala beschriften, mit passenden Linien. Rechtsklick auf die Preisskala, unter Beschriftungen und Linien.",
+      "es": "Los gráficos pueden etiquetar en el eje de precios el máximo más alto y el mínimo más bajo visibles, el cierre del día anterior y el nombre del mercado, con sus líneas. Haz clic derecho en el eje de precios, en Etiquetas y Líneas.",
+      "hi": "चार्ट मूल्य अक्ष पर दृश्य में सबसे ऊँचे उच्च, सबसे नीच निम्न, पिछले दिन के बंद और बाज़ार के नाम को रेखाओं सहित टैग कर सकते हैं। मूल्य अक्ष पर राइट-क्लिक करें, लेबल और रेखाओं में।",
+      "pl": "Wykresy mogą oznaczać na osi cen najwyższe maksimum i najniższe minimum w widoku, zamknięcie poprzedniego dnia i nazwę rynku, wraz z liniami. Kliknij prawym przyciskiem oś cen, w sekcjach Etykiety i Linie.",
+      "ru": "Графики теперь могут отмечать на шкале цен самый высокий максимум и самый низкий минимум в области просмотра, закрытие предыдущего дня и название рынка — вместе с линиями. Щёлкните правой кнопкой по шкале цен: метки и линии.",
+      "zh": "图表现在可以在价格轴上标记视图内的最高价与最低价、前日收盘价和市场名称，并配上相应线条。右键点击价格轴，在标签与线条下设置。",
+      "zh-Hant": "圖表現在可以在價格軸上標記視圖內的最高價與最低價、前日收盤價和市場名稱，並配上相應線條。右鍵點擊價格軸，在標籤與線條下設置。"
+    }
+  }
+]
