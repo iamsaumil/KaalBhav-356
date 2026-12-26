@@ -406,7 +406,7 @@ pub fn contracts() -> Vec<SearchResult> {
         .map(|contract| {
             SearchResult::new(
                 contract.source,
-                format!("{}{NAME_SEPARATOR}{}", contract.symbol, contrac             format!("{}{NAME_SEPARATOR}{}", contract.symbol, contract.name),
+                format!("{}{NAME_SEPARATOR}{}", contract.symbol, contract.name),
                 contract.symbol,
             )
         })
